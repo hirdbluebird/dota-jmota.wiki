@@ -1,4 +1,4 @@
-## Welcome to the dota-jmota wiki!
+Welcome to the dota-jmota wiki!
 
 Dota Jmota - is quiz application with Dota 2 thematics.
 
